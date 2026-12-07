@@ -1,0 +1,12 @@
+{
+  "name": "ch32h417-tools",
+  "description": "Command-line toolchain for the WCH CH32H417",
+  "owner": { "name": "Y2Kmeltdown" },
+  "plugins": [
+    {
+      "name": "ch32h417",
+      "source": "./",
+      "description": "Build, flash, test and debug dual-core CH32H417 firmware with a WCH-LinkE probe"
+    }
+  ]
+}
