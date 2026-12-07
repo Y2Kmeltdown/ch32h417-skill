@@ -19,10 +19,8 @@ Linux and macOS are untested.
 
 ## Install in Claude Code
 
-Replace `OWNER/REPO` with this repository's GitHub name, or use the path of a local clone:
-
 ```
-claude plugin marketplace add OWNER/REPO
+claude plugin marketplace add Y2Kmeltdown/ch32h417-skill
 claude plugin install ch32h417@ch32h417-tools
 ```
 
