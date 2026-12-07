@@ -2,5 +2,6 @@
   "name": "ch32h417",
   "version": "1.0.0",
   "description": "Build, flash, test and debug dual-core CH32H417 firmware with a WCH-LinkE probe",
-  "author": { "name": "Y2Kmeltdown" }
+  "author": { "name": "Y2Kmeltdown" },
+  "license": "MIT"
 }

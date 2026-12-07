@@ -51,3 +51,7 @@ lists every command.
 
 MounRiver's dual-core CH32H417 template builds as it is. For extra source folders, defines or console settings, add a
 `ch32.json`. [SKILL.md](skills/ch32h417/SKILL.md) describes it, along with the chip's pitfalls and fixes for common errors.
+
+## Licence
+
+[MIT](LICENSE)
